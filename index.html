@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZOU Designs Lab | Design and technology consultancy</title>
+<meta name="description" content="ZOU is a multidisciplinary design and technology consultancy in Chennai and Bangalore: architecture, interiors, design research, custom office tools, 3D printing and digital fabrication.">
+<link rel="icon" href="zou-logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#24262A}a:hover{color:#2F7F78}
+.nl{text-decoration:none}
+.mf p{transition:color .25s}
+.mf:hover p{color:var(--pop) !important;-webkit-text-stroke:1.5px #24262A !important}
+.mq{display:flex;width:max-content;animation:mq 34s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.gh:hover{background:var(--pop) !important;color:#24262A !important}
+.mk{background-image:linear-gradient(transparent 56%,var(--pop) 56%,var(--pop) 90%,transparent 90%);background-repeat:no-repeat;background-size:100% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .05em;animation:mk 10s cubic-bezier(.3,.7,.2,1) infinite}
+@keyframes mk{0%{background-size:0% 100%}12%,100%{background-size:100% 100%}}
+.trk{animation:trk 6s linear infinite}
+@keyframes trk{to{stroke-dashoffset:-691}}
+.pl{transform-box:fill-box;transform-origin:center;opacity:0;animation:pl 6s ease-out infinite}
+@keyframes pl{0%{opacity:.9;transform:scale(1)}18%{opacity:0;transform:scale(1.9)}100%{opacity:0}}
+.tv{animation:tv 2.6s linear infinite}
+@keyframes tv{to{stroke-dashoffset:-306}}
+@media (prefers-reduced-motion:reduce){.mq,.trk,.pl,.tv,.mk{animation:none}.mf p{transition:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>!function(n){"function"==typeof define&&define.amd?define(n):n()}(function(){var n,t,e,i,r,o,f,u,c,a,s,h,l,p,y,d,v,_="http://www.w3.org/2000/svg",w="http://www.w3.org/1999/xhtml",m=null,g=void 0,b={},k=[],x=/acit|ex(?:s|g|n|p|$)|rph|grid|ows|mnc|ntw|ine[ch]|zoo|^ord|itera/i,C=Array.isArray;function M(n,t){for(var e in t)n[e]=t[e];return n}function S(n){n&&n.parentNode&&n.parentNode.removeChild(n)}function $(t,e,i){var r,o,f,u={};for(f in e)"key"==f?r=e[f]:"ref"==f?o=e[f]:u[f]=e[f];if(arguments.length>2&&(u.children=arguments.length>3?n.call(arguments,2):i),"function"==typeof t&&t.defaultProps!=m)for(f in t.defaultProps)u[f]===g&&(u[f]=t.defaultProps[f]);return A(t,u,r,o,m)}function A(n,i,r,o,f){var u={type:n,props:i,key:r,ref:o,__k:m,__:m,__b:0,__e:m,__c:m,constructor:g,__v:f==m?++e:f,__i:-1,__u:0};return f==m&&t.vnode!=m&&t.vnode(u),u}function I(n){return n.children}function P(n,t){this.props=n,this.context=t}function E(n,t){if(t==m)return n.__?E(n.__,n.__i+1):m;for(var e;t<n.__k.length;t++)if((e=n.__k[t])!=m&&e.__e!=m)return e.__e;return"function"==typeof n.type?E(n):m}function F(n){if(n.__P&&n.__d){var e=n.__v,i=e.__e,r=[],o=[],f=M({},e);f.__v=e.__v+1,t.vnode&&t.vnode(f),B(n.__P,f,e,n.__n,n.__P.namespaceURI,32&e.__u?[i]:m,r,i==m?E(e):i,!!(32&e.__u),o),f.__v=e.__v,f.__.__k[f.__i]=f,G(r,f,o),e.__e=e.__=null,f.__e!=i&&H(f)}}function H(n){if((n=n.__)!=m&&n.__c!=m)return n.__e=n.__c.base=m,n.__k.some(function(t){if(t!=m&&t.__e!=m)return n.__e=n.__c.base=t.__e}),H(n)}function L(n){(!n.__d&&(n.__d=!0)&&r.push(n)&&!T.__r++||o!=t.debounceRendering)&&((o=t.debounceRendering)||f)(T)}function T(){try{for(var n,t=1;r.length;)r.length>t&&r.sort(u),n=r.shift(),t=r.length,F(n)}finally{r.length=T.__r=0}}function j(n,t,e,i,r,o,f,u,c,a,s){var h,l,p,y,d,v,_=i&&i.__k||k,w=t.length;for(c=O(e,t,_,c,w),h=0;h<w;h++)(p=e.__k[h])!=m&&(l=-1!=p.__i&&_[p.__i]||b,p.__i=h,v=B(n,p,l,r,o,f,u,c,a,s),y=p.__e,p.ref&&l.ref!=p.ref&&(l.ref&&Q(l.ref,m,p),s.push(p.ref,p.__c||y,p)),d==m&&y!=m&&(d=y),4&p.__u?(c=V(p,c,n),l.__e&&(l.__e=m)):"function"==typeof p.type&&v!==g?c=v:y&&(c=y.nextSibling),p.__u&=-7);return e.__e=d,c}function O(n,t,e,i,r){var o,f,u,c,a,s=e.length,h=s,l=0;for(n.__k=new Array(r),o=0;o<r;o++)(f=t[o])!=m&&"boolean"!=typeof f&&"function"!=typeof f?("string"==typeof f||"number"==typeof f||"bigint"==typeof f||f.constructor==String?f=n.__k[o]=A(m,f,m,m,m):C(f)?f=n.__k[o]=A(I,{children:f},m,m,m):f.constructor===g&&f.__b>0?f=n.__k[o]=A(f.type,f.props,f.key,f.ref?f.ref:m,f.__v):n.__k[o]=f,c=o+l,f.__=n,f.__b=n.__b+1,a=f.__i=z(f,e,c,h),u=m,-1!=a&&(h--,(u=e[a])&&(u.__u|=2)),u==m||u.__v==m?(-1==a&&(r>s?l--:r<s&&l++),"function"!=typeof f.type&&(f.__u|=4)):a!=c&&(a==c-1?l--:a==c+1?l++:(a>c?l--:l++,f.__u|=4))):n.__k[o]=m;if(h)for(o=0;o<s;o++)(u=e[o])!=m&&0==(2&u.__u)&&(u.__e==i&&(i=E(u)),U(u,u));return i}function V(n,t,e){var i,r;if("function"==typeof n.type){for(i=n.__k,r=0;i&&r<i.length;r++)i[r]&&(i[r].__=n,t=V(i[r],t,e));return t}n.__e!=t&&(t&&n.type&&!t.parentNode&&(t=E(n)),t=e.insertBefore(n.__e,t||m));do{t=t&&t.nextSibling}while(t!=m&&8==t.nodeType);return t}function z(n,t,e,i){var r,o,f,u=n.key,c=n.type,a=t[e],s=a!=m&&0==(2&a.__u);if(a===m&&null==u||s&&u==a.key&&c==a.type)return e;if(i>(s?1:0))for(r=e-1,o=e+1;r>=0||o<t.length;)if((a=t[f=r>=0?r--:o++])!=m&&0==(2&a.__u)&&u==a.key&&c==a.type)return f;return-1}function N(n,t,e){"-"==t[0]?n.setProperty(t,e==m?"":e):n[t]=e==m?"":"number"!=typeof e||x.test(t)?e:e+"px"}function R(n,t,e,i,r){var o,f;n:if("style"==t)if("string"==typeof e)n.style.cssText=e;else{if("string"==typeof i&&(n.style.cssText=i=""),i)for(t in i)e&&t in e||N(n.style,t,"");if(e)for(t in e)i&&e[t]==i[t]||N(n.style,t,e[t])}else if("o"==t[0]&&"n"==t[1])o=t!=(t=t.replace(h,"$1")),f=t.toLowerCase(),t=f in n||"onFocusOut"==t||"onFocusIn"==t?f.slice(2):t.slice(2),n.l||(n.l={}),n.l[t+o]=e,e?i?e[s]=i[s]:(e[s]=l,n.addEventListener(t,o?y:p,o)):n.removeEventListener(t,o?y:p,o);else{if(r==_)t=t.replace(/xlink(H|:h)/,"h").replace(/sName$/,"s");else if("width"!=t&&"height"!=t&&"href"!=t&&"list"!=t&&"form"!=t&&"tabIndex"!=t&&"download"!=t&&"rowSpan"!=t&&"colSpan"!=t&&"role"!=t&&"popover"!=t&&t in n)try{n[t]=e==m?"":e;break n}catch(n){}"function"==typeof e||(e==m||!1===e&&"-"!=t[4]?n.removeAttribute(t):n.setAttribute(t,"popover"==t&&1==e?"":e))}}function q(n){return function(e){if(this.l){var i=this.l[e.type+n];if(e[a]==m)e[a]=l++;else if(e[a]<i[s])return;return i(t.event?t.event(e):e)}}}function B(n,e,i,r,o,f,u,c,a,s){var h,l,p,y,d,v,_,w,b,x,$,A,F,H,L,T,O=e.type;if(e.constructor!==g)return m;128&i.__u&&(a=!!(32&i.__u),f=[c=e.__e=i.__e]),(h=t.__b)&&h(e);n:if("function"==typeof O){l=u.length;try{if(b=e.props,x=O.prototype&&O.prototype.render,$=(h=O.contextType)&&r[h.__c],A=h?$?$.props.value:h.__:r,i.__c?w=(p=e.__c=i.__c).__=p.__E:(x?e.__c=p=new O(b,A):(e.__c=p=new P(b,A),p.constructor=O,p.render=W),$&&$.sub(p),p.state||(p.state={}),p.__n=r,y=p.__d=!0,p.__h=[],p._sb=[]),x&&p.__s==m&&(p.__s=p.state),x&&O.getDerivedStateFromProps!=m&&(p.__s==p.state&&(p.__s=M({},p.__s)),M(p.__s,O.getDerivedStateFromProps(b,p.__s))),d=p.props,v=p.state,p.__v=e,y)x&&O.getDerivedStateFromProps==m&&p.componentWillMount!=m&&p.componentWillMount(),x&&p.componentDidMount!=m&&p.__h.push(p.componentDidMount);else{if(x&&O.getDerivedStateFromProps==m&&b!==d&&p.componentWillReceiveProps!=m&&p.componentWillReceiveProps(b,A),e.__v==i.__v||!p.__e&&p.shouldComponentUpdate!=m&&!1===p.shouldComponentUpdate(b,p.__s,A)){e.__v!=i.__v&&(p.props=b,p.state=p.__s,p.__d=!1),e.__e=i.__e,e.__k=i.__k,e.__k.some(function(n){n&&(n.__=e)}),k.push.apply(p.__h,p._sb),p._sb=[],p.__h.length&&u.push(p),c=E(i);break n}p.componentWillUpdate!=m&&p.componentWillUpdate(b,p.__s,A),x&&p.componentDidUpdate!=m&&p.__h.push(function(){p.componentDidUpdate(d,v,_)})}if(p.context=A,p.props=b,p.__P=n,p.__e=!1,F=t.__r,H=0,x)p.state=p.__s,p.__d=!1,F&&F(e),h=p.render(p.props,p.state,p.context),k.push.apply(p.__h,p._sb),p._sb=[];else do{p.__d=!1,F&&F(e),h=p.render(p.props,p.state,p.context),p.state=p.__s}while(p.__d&&++H<25);p.state=p.__s,p.getChildContext!=m&&(r=M(M({},r),p.getChildContext())),x&&!y&&p.getSnapshotBeforeUpdate!=m&&(_=p.getSnapshotBeforeUpdate(d,v)),L=h!=m&&h.type===I&&h.key==m?J(h.props.children):h,c=j(n,C(L)?L:[L],e,i,r,o,f,u,c,a,s),p.base=e.__e,e.__u&=-161,p.__h.length&&u.push(p),w&&(p.__E=p.__=m)}catch(n){if(u.length=l,e.__v=m,a||f!=m){if(n.then){for(e.__u|=a?160:128;c&&8==c.nodeType&&c.nextSibling;)c=c.nextSibling;f!=m&&(f[f.indexOf(c)]=m),e.__e=c}else if(f!=m)for(T=f.length;T--;)S(f[T])}else e.__e=i.__e;e.__k==m&&(e.__k=i.__k||[]),n.then||D(e),t.__e(n,e,i)}}else f==m&&e.__v==i.__v?(e.__k=i.__k,e.__e=i.__e):c=e.__e=K(i.__e,e,i,r,o,f,u,a,s);return(h=t.diffed)&&h(e),128&e.__u?void 0:c}function D(n){n&&(n.__c&&(n.__c.__e=!0),n.__k&&n.__k.some(D))}function G(n,e,i){for(var r=0;r<i.length;r++)Q(i[r],i[++r],i[++r]);t.__c&&t.__c(e,n),n.some(function(e){try{n=e.__h,e.__h=[],n.some(function(n){n.call(e)})}catch(n){t.__e(n,e.__v)}})}function J(n){return"object"!=typeof n||n==m||n.__b>0?n:C(n)?n.map(J):n.constructor!==g?null:M({},n)}function K(e,i,r,o,f,u,c,a,s){var h,l,p,y,d,v,k,x=r.props||b,M=i.props,$=i.type;if("svg"==$?f=_:"math"==$?f="http://www.w3.org/1998/Math/MathML":f||(f=w),u!=m)for(h=0;h<u.length;h++)if((d=u[h])&&"setAttribute"in d==!!$&&($?d.localName==$:3==d.nodeType)){e=d,u[h]=m;break}if(e==m){if($==m)return document.createTextNode(M);e=document.createElementNS(f,$,M.is&&M),a&&(t.__m&&t.__m(i,u),a=!1),u=m}if($==m)x===M||a&&e.data==M||(e.data=M);else{if(u="textarea"==$&&M.defaultValue!=m?m:u&&n.call(e.childNodes),!a&&u!=m)for(x={},h=0;h<e.attributes.length;h++)x[(d=e.attributes[h]).name]=d.value;for(h in x)d=x[h],"dangerouslySetInnerHTML"==h?p=d:"children"==h||h in M||"value"==h&&"defaultValue"in M||"checked"==h&&"defaultChecked"in M||R(e,h,m,d,f);for(h in M)d=M[h],"children"==h?y=d:"dangerouslySetInnerHTML"==h?l=d:"value"==h?v=d:"checked"==h?k=d:a&&"function"!=typeof d||x[h]===d||R(e,h,d,x[h],f);if(l)a||p&&(l.__html==p.__html||l.__html==e.innerHTML)||(e.innerHTML=l.__html),i.__k=[];else if(p&&(e.innerHTML=""),j("template"==i.type?e.content:e,C(y)?y:[y],i,r,o,"foreignObject"==$?w:f,u,c,u?u[0]:r.__k&&E(r,0),a,s),u!=m)for(h=u.length;h--;)S(u[h]);a&&"textarea"!=$||(h="value","progress"==$&&v==m?e.removeAttribute("value"):v!=g&&(v!==e[h]||"progress"==$&&!v||"option"==$&&v!=x[h])&&R(e,h,v,x[h],f),h="checked",k!=g&&k!=e[h]&&R(e,h,k,x[h],f))}return e}function Q(n,e,i){try{if("function"==typeof n){var r="function"==typeof n.__u;r&&n.__u(),r&&e==m||(n.__u=n(e))}else n.current=e}catch(n){t.__e(n,i)}}function U(n,e,i){var r,o;if(t.unmount&&t.unmount(n),(r=n.ref)&&(r.current&&r.current!=n.__e||Q(r,m,e)),(r=n.__c)!=m){if(r.componentWillUnmount)try{r.componentWillUnmount()}catch(n){t.__e(n,e)}r.base=r.__P=r.__n=m}if(r=n.__k)for(o=0;o<r.length;o++)r[o]&&U(r[o],e,i||"function"!=typeof n.type);i||S(n.__e),n.__c=n.__=n.__e=g}function W(n,t,e){return this.constructor(n,e)}function X(e,i,r){var o,f,u,c;i==document&&(i=document.documentElement),t.__&&t.__(e,i),f=(o="function"==typeof r)?m:r&&r.__k||i.__k,u=[],c=[],B(i,e=(!o&&r||i).__k=$(I,m,[e]),f||b,b,i.namespaceURI,!o&&r?[r]:f?m:i.firstChild?n.call(i.childNodes):m,u,!o&&r?r:f?f.__e:i.firstChild,o,c),G(u,e,c),e.props.children=m}n=k.slice,t={__e:function(n,t,e,i){for(var r,o,f;t=t.__;)if((r=t.__c)&&!r.__)try{if((o=r.constructor)&&o.getDerivedStateFromError!=m&&(r.setState(o.getDerivedStateFromError(n)),f=r.__d),r.componentDidCatch!=m&&(r.componentDidCatch(n,i||{}),f=r.__d),f)return r.__E=r}catch(t){n=t}throw n}},e=0,i=function(n){return n!=m&&n.constructor===g},P.prototype.setState=function(n,t){var e;e=this.__s!=m&&this.__s!=this.state?this.__s:this.__s=M({},this.state),"function"==typeof n&&(n=n(M({},e),this.props)),n&&M(e,n),n!=m&&this.__v&&(t&&this._sb.push(t),L(this))},P.prototype.forceUpdate=function(n){this.__v&&(this.__e=!0,n&&this.__h.push(n),L(this))},P.prototype.render=I,r=[],f="function"==typeof Promise?Promise.prototype.then.bind(Promise.resolve()):setTimeout,u=function(n,t){return n.__v.__b-t.__v.__b},T.__r=0,c=Math.random().toString(8),a="__d"+c,s="__a"+c,h=/(PointerCapture)$|Capture$/i,l=0,p=q(!1),y=q(!0),d=0,v={__proto__:null,render:X,hydrate:function n(t,e){X(t,e,n)},createElement:$,h:$,Fragment:I,createRef:function(){return{current:m}},isValidElement:i,Component:P,cloneElement:function(t,e,i){var r,o,f,u,c=M({},t.props);for(f in t.type&&t.type.defaultProps&&(u=t.type.defaultProps),e)"key"==f?r=e[f]:"ref"==f?o=e[f]:c[f]=e[f]===g&&u!=g?u[f]:e[f];return arguments.length>2&&(c.children=arguments.length>3?n.call(arguments,2):i),A(t.type,c,r||t.key,o||t.ref,m)},createContext:function(n){function t(n){var e,i;return this.getChildContext||(e=new Set,(i={})[t.__c]=this,this.getChildContext=function(){return i},this.componentWillUnmount=function(){e=m},this.shouldComponentUpdate=function(n){this.props.value!=n.value&&e.forEach(function(n){n.__e=!0,L(n)})},this.sub=function(n){e.add(n);var t=n.componentWillUnmount;n.componentWillUnmount=function(){e&&e.delete(n),t&&t.call(n)}}),n.children}return t.__c="__cC"+d++,t.__=n,t.Provider=t.__l=(t.Consumer=function(n,t){return n.children(t)}).contextType=t,t},toChildArray:function n(t,e){return e=e||[],t==m||"boolean"==typeof t||(C(t)?t.some(function(t){n(t,e)}):e.push(t)),e},options:t},typeof module<"u"?module.exports=v:self.preact=v});
+//# sourceMappingURL=preact.min.umd.js.map
+</script>
+<script>!function(n,e){"object"==typeof exports&&"undefined"!=typeof module?module.exports=e():"function"==typeof define&&define.amd?define(e):n.htm=e()}(this,function(){var n=function(e,t,u,s){var r;t[0]=0;for(var p=1;p<t.length;p++){var h=t[p++],o=t[p]?(t[0]|=h?1:2,u[t[p++]]):t[++p];3===h?s[0]=o:4===h?s[1]=Object.assign(s[1]||{},o):5===h?(s[1]=s[1]||{})[t[++p]]=o:6===h?s[1][t[++p]]+=o+"":h?(r=e.apply(o,n(e,o,u,["",null])),s.push(r),o[0]?t[0]|=2:(t[p-2]=0,t[p]=r)):s.push(o)}return s},e=new Map;return function(t){var u=e.get(this);return u||(u=new Map,e.set(this,u)),(u=n(this,u.get(t)||(u.set(t,u=function(n){for(var e,t,u=1,s="",r="",p=[0],h=function(n){1===u&&(n||(s=s.replace(/^\s*\n\s*|\s*\n\s*$/g,"")))?p.push(0,n,s):3===u&&(n||s)?(p.push(3,n,s),u=2):2===u&&"..."===s&&n?p.push(4,n,0):2===u&&s&&!n?p.push(5,0,!0,s):u>=5&&((s||!n&&5===u)&&(p.push(u,0,s,t),u=6),n&&(p.push(u,n,0,t),u=6)),s=""},o=0;o<n.length;o++){o&&(1===u&&h(),h(o));for(var f=0;f<n[o].length;f++)e=n[o][f],1===u?"<"===e?(h(),p=[p],u=3):s+=e:4===u?"--"===s&&">"===e?(u=1,s=""):s=e+s[0]:r?e===r?r="":s+=e:'"'===e||"'"===e?r=e:">"===e?(h(),u=1):u&&("="===e?(u=5,t=s,s=""):"/"===e&&(u<5||">"===n[o][f+1])?(h(),3===u&&(p=p[0]),u=p,(p=p[0]).push(2,0,u),u=0):" "===e||"\t"===e||"\n"===e||"\r"===e?(h(),u=2):s+=e),3===u&&"!--"===s&&(u=4,p=p[0])}return h(),p}(t)),u),arguments,[])).length>1?u:u[0]}});
+</script>
+<script>
+const html = htm.bind(preact.h);
+const TEMPLATE = (v) => html`<div style="--pop: ${v.pop}; font-family: 'Archivo', system-ui, sans-serif; font-size: 17px; line-height: 1.5; color: #24262A; background: #FFFFFF; overflow-x: hidden">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 28px; padding: 18px clamp(16px, 3vw, 40px)">
+<a href="#top" class="nl" style="display: flex; align-items: center; gap: 12px">
+<img src="zou-logo.png" alt="ZOU" style="display: block; height: 46px; width: auto" />
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #5F6368">Designs Lab</span>
+</a>
+<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">
+<a class="nl" href="#disciplines">Disciplines</a>
+<a class="nl" href="#services">Services</a>
+<a class="nl" href="#works">ZOU Works</a>
+<a class="nl" href="#tool">Try a tool</a>
+<a class="nl gh" href="#contact" style="border: 1px solid #24262A; border-radius: 999px; padding: 11px 18px; color: #24262A; background: ${v.pop}">Talk to us</a>
+</nav>
+</header>
+
+<section id="top" style="padding: 4px clamp(16px, 3vw, 40px) 0">
+<div onPointerMove=${v.heroMove} onPointerLeave=${v.heroLeave} style="position: relative; border: 1px solid #DADDE1; border-radius: 6px; overflow: hidden; cursor: crosshair; touch-action: pan-y; background-color: #FFFFFF; background-image: linear-gradient(#ECEEF1 1px, transparent 1px), linear-gradient(90deg, #ECEEF1 1px, transparent 1px), linear-gradient(#F6F7F8 1px, transparent 1px), linear-gradient(90deg, #F6F7F8 1px, transparent 1px); background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px">
+<svg viewBox="0 0 1200 540" style="display: block; width: 100%; height: auto; overflow: hidden" role="img" aria-label="The letters Z O U printed as a 3D object, one layer at a time">
+<path d=${v.blobHero} fill=${v.pop} opacity="0.5"></path>
+<path d=${v.floor} fill="none" stroke="#24262A" stroke-opacity="0.08" stroke-width="1"></path>
+${(v.layers).map((l, $index) => html`<path d=${l.d} fill=${l.fill} fill-rule="evenodd" stroke=${l.stroke} stroke-width=${l.sw} stroke-linejoin="round"></path>`)}
+${(v.noz.show) ? html`
+<path d=${v.noz.part} fill="none" stroke=${v.accent} stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d=${v.noz.rod} fill="none" stroke="#24262A" stroke-opacity="0.3" stroke-width="1.2"></path>
+<path d=${v.noz.head} fill="#24262A"></path>
+<circle cx=${v.noz.x} cy=${v.noz.y} r="4" fill=${v.pop} stroke="#24262A" stroke-width="1"></circle>
+` : null}
+</svg>
+<div style="position: absolute; top: 16px; left: 18px; display: flex; flex-direction: column; gap: 4px; pointer-events: none; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44">
+<span style="display: flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: ${v.pop}; box-shadow: 0 0 0 1px #24262A"></span>${v.status}</span>
+<span>${v.layerLabel}</span>
+<span>${v.zLabel}</span>
+</div>
+<div style="position: absolute; top: 16px; right: 18px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44; text-align: right">
+<span>Nozzle 0.4 mm</span>
+<span>Move to orbit</span>
+<button type="button" class="gh" onClick=${v.reprint} style="margin-top: 8px; min-height: 44px; background: #FFFFFF; color: #24262A; border: 1px solid #24262A; padding: 8px 16px; cursor: pointer; font: inherit; letter-spacing: .06em; text-transform: uppercase">Reprint</button>
+</div>
+${(v.show) ? html`
+<div style="position: absolute; left: ${v.cx}px; top: 0; bottom: 0; width: 1px; background: ${v.accentLine}; pointer-events: none"></div>
+<div style="position: absolute; top: ${v.cy}px; left: 0; right: 0; height: 1px; background: ${v.accentLine}; pointer-events: none"></div>
+<div style="position: absolute; left: ${v.lx}px; top: ${v.ly}px; pointer-events: none; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: ${v.accent}; background: #FFFFFF; padding: 2px 6px; border: 1px solid #DADDE1; border-radius: 3px; white-space: nowrap">${v.coord}</div>
+` : null}
+<div style="position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: auto auto; border-top: 1px solid #24262A; border-left: 1px solid #24262A; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #24262A">
+<div style="grid-row: span 2; display: flex; align-items: center; padding: 6px 14px; font-weight: 500; border-right: 1px solid #24262A">ZOU</div>
+<div style="padding: 6px 14px; border-bottom: 1px solid #DADDE1">Drawing: ZOU, printed</div>
+<div style="padding: 6px 14px">Scale 1:1</div>
+</div>
+</div>
+<div style="padding: clamp(36px, 5vw, 64px) 0 clamp(64px, 8vw, 112px); display: flex; flex-direction: column; gap: 32px">
+<h1 style="margin: 0; font-stretch: 100%; font-weight: 800; text-transform: uppercase; letter-spacing: -.015em; line-height: .9; font-size: clamp(40px, 6.6vw, 108px); max-width: 15ch; text-wrap: balance">Everything we make is built in <span class="mk">layers.</span></h1>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 48px; border-top: 1px solid #DADDE1; padding-top: 22px">
+<p style="margin: 0; max-width: 46ch; font-size: 20px; line-height: 1.45; color: #3C3F44">ZOU is a multidisciplinary design and technology consultancy. We advise studios, offices and clients across architecture, interiors, design research, software tools, 3D printing and digital fabrication. Each discipline is a layer; together they make the work.</p>
+</div>
+</div>
+</section>
+
+<section id="disciplines" style="border-top: 1px solid #DADDE1; padding: clamp(56px, 7vw, 104px) clamp(16px, 3vw, 40px); display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<h2 style="margin: 0; font-stretch: 100%; font-weight: 800; text-transform: uppercase; letter-spacing: -.02em; line-height: .95; font-size: clamp(32px, 4.2vw, 60px)">Six disciplines. <span class="mk">One stack.</span></h2>
+<ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #DADDE1">
+${(v.disc).map((d, $index) => html`
+<li style="border-bottom: 1px solid #DADDE1">
+<button type="button" onClick=${d.pick} aria-pressed=${d.on} style="width: 100%; min-height: 48px; display: flex; gap: 18px; align-items: baseline; background: none; border: 0; padding: 13px 0; text-align: left; cursor: pointer; font: inherit; color: #24262A">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; width: 28px; flex: none; color: ${d.numColor}">${d.num}</span>
+<span style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-weight: 750; text-transform: uppercase; font-size: 20px; line-height: 1.2; letter-spacing: -.005em; color: ${d.nameColor}">${d.name}</span>
+${(d.on) ? html`<span style="font-size: 15px; line-height: 1.45; color: #5F6368; max-width: 44ch">${d.desc}</span>` : null}
+</span>
+</button>
+</li>
+`)}
+</ol>
+</div>
+<div style="flex: 1.3 1 480px; min-width: 0; position: relative; border: 1px solid #DADDE1; border-radius: 6px; overflow: hidden; background-color: #FFFFFF; background-image: linear-gradient(#F3F5F7 1px, transparent 1px), linear-gradient(90deg, #F3F5F7 1px, transparent 1px); background-size: 20px 20px">
+<svg viewBox="0 0 720 620" style="display: block; width: 100%; height: auto" role="img" aria-label=${v.discAria}>
+<path d=${v.blobDisc} fill=${v.pop} opacity="0.45"></path>
+${(v.dPaths).map((q, $index) => html`<path d=${q.d} fill=${q.fill} stroke=${q.stroke} stroke-width=${q.sw} stroke-dasharray=${q.dash} opacity=${q.op} stroke-linejoin="round" stroke-linecap="round"></path>`)}
+${(v.dTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx.a} dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500" fill=${tx.color} opacity=${tx.op}>${tx.s}</text>`)}
+</svg>
+<div style="position: absolute; top: 14px; left: 16px; display: flex; flex-direction: column; gap: 3px; pointer-events: none; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44">
+<span style="display: flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: ${v.pop}; box-shadow: 0 0 0 1px #24262A"></span>${v.dStatus}</span>
+<span>${v.dLayer}</span>
+</div>
+<div style="position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: auto auto; border-top: 1px solid #24262A; border-left: 1px solid #24262A; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #24262A">
+<div style="grid-row: span 2; display: flex; align-items: center; padding: 6px 14px; font-weight: 500; border-right: 1px solid #24262A">ZOU</div>
+<div style="padding: 6px 14px; border-bottom: 1px solid #DADDE1">Drawing: ${v.discName}</div>
+<div style="padding: 6px 14px">${v.discNo} of 06</div>
+</div>
+</div>
+</section>
+
+<section id="services" style="background: ${v.popSoft}; border-top: 1px solid #DADDE1; padding: clamp(56px, 7vw, 104px) clamp(16px, 3vw, 40px); display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 56px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 820px">
+<h2 style="margin: 0; font-stretch: 100%; font-weight: 800; text-transform: uppercase; letter-spacing: -.02em; line-height: .95; font-size: clamp(32px, 4.2vw, 60px)">What we do for <span class="mk">studios and offices.</span></h2>
+</div>
+</div>
+
+<div style="border: 1px solid #24262A; border-top: 3px solid ${v.accent}; background: #FFFFFF; padding: clamp(24px, 3vw, 40px); display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: ${v.accent}">Our expertise</span>
+<p style="margin: 0; font-weight: 750; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.12; letter-spacing: -.015em">We sit with your office and <span class="mk">tailor everything</span> to how you already work.</p>
+<p style="margin: 0; font-size: 16px; color: #3C3F44; max-width: 46ch">No off-the-shelf package. Every tool, workflow and training session starts from your drawings, your files and your team.</p>
+</div>
+<figure style="flex: 1 1 360px; min-width: 0; max-width: 520px; margin: 0; align-self: center; display: flex; flex-direction: column; gap: 8px">
+<svg viewBox="0 0 480 330" style="display: block; width: 100%; height: auto" role="img" aria-label="Loop of the four steps: sit with you, map the work, build around you, train and hand over, with your office at the centre">
+<circle cx="240" cy="160" r="110" fill="none" stroke="#C9CED3" stroke-width="1.2" stroke-dasharray="3 5"></circle>
+<circle class="trk" cx="240" cy="160" r="110" fill="none" stroke=${v.accent} stroke-width="3" stroke-linecap="round" stroke-dasharray="40 651" transform="rotate(-90 240 160)"></circle>
+<text x="240" y="154" text-anchor="middle" font-family="Archivo, system-ui, sans-serif" font-size="24" font-weight="800" fill="#24262A">YOUR OFFICE</text>
+<text x="240" y="180" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5F6368">AT THE CENTRE</text>
+<circle class="pl" cx="240" cy="50" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 0s"></circle>
+<circle cx="240" cy="50" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
+<text x="240" y="51" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">01</text>
+<text x="240" y="14" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">SIT WITH YOU</text>
+<circle class="pl" cx="350" cy="160" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 1.5s"></circle>
+<circle cx="350" cy="160" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
+<text x="350" y="161" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">02</text>
+<text x="350" y="200" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">MAP THE WORK</text>
+<circle class="pl" cx="240" cy="270" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 3s"></circle>
+<circle cx="240" cy="270" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
+<text x="240" y="271" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">03</text>
+<text x="240" y="312" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">BUILD AROUND YOU</text>
+<circle class="pl" cx="130" cy="160" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 4.5s"></circle>
+<circle cx="130" cy="160" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
+<text x="130" y="161" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">04</text>
+<text x="130" y="200" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">TRAIN & HAND OVER</text>
+</svg>
+<figcaption style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #5F6368; text-align: center">How every engagement runs</figcaption>
+</figure>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; border-top: 1px solid #24262A; border-left: 1px solid #DADDE1; background: #FFFFFF">
+<div style="flex: 1 1 300px; min-width: 0; border-right: 1px solid #DADDE1; border-bottom: 1px solid #DADDE1; padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase"><span style="color: #5F6368">S.01</span><span style="border-bottom: 2px solid ${v.accent}; color: ${v.accent}">Consultation</span></div>
+<h3 style="margin: 0; font-weight: 750; font-size: 23px; line-height: 1.15; letter-spacing: -.01em">Digital fabrication consultancy</h3>
+<p style="margin: 0; font-size: 16px; color: #3C3F44">We advise on the route from file to part: parametric set-up, CNC, laser and 3D printing, materials and vendors.</p>
+<span style="margin-top: auto; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #5F6368">Parametric files · CNC · Laser · 3D printing</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border-right: 1px solid #DADDE1; border-bottom: 1px solid #DADDE1; padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase"><span style="color: #5F6368">S.02</span><span style="border-bottom: 2px solid ${v.accent}; color: ${v.accent}">Office tools</span></div>
+<h3 style="margin: 0; font-weight: 750; font-size: 23px; line-height: 1.15; letter-spacing: -.01em">Custom tools for your office</h3>
+<p style="margin: 0; font-size: 16px; color: #3C3F44">Project management, tracking and file systems curated around your team and the way it already shares files.</p>
+<span style="margin-top: auto; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #5F6368">Project management · Hours · Pipelines</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border-right: 1px solid #DADDE1; border-bottom: 1px solid #DADDE1; padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase"><span style="color: #5F6368">S.03</span><span style="border-bottom: 2px solid ${v.accent}; color: ${v.accent}">Plug-ins</span></div>
+<h3 style="margin: 0; font-weight: 750; font-size: 23px; line-height: 1.15; letter-spacing: -.01em">Built into AutoCAD, Rhino and Revit</h3>
+<p style="margin: 0; font-size: 16px; color: #3C3F44">Toolbars, plug-ins and scripts inside the software your team already opens every morning.</p>
+<span style="margin-top: auto; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #5F6368">AutoCAD · Rhino · Revit</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border-right: 1px solid #DADDE1; border-bottom: 1px solid #DADDE1; padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase"><span style="color: #5F6368">S.04</span><span style="border-bottom: 2px solid #24262A">Training</span></div>
+<h3 style="margin: 0; font-weight: 750; font-size: 23px; line-height: 1.15; letter-spacing: -.01em">AI workflow automation, taught</h3>
+<p style="margin: 0; font-size: 16px; color: #3C3F44">Hands-on sessions that teach your team to automate repeat office work with AI, in their own tools and files.</p>
+<span style="margin-top: auto; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #5F6368">Workshops · AI agents · Automation</span>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border-right: 1px solid #DADDE1; border-bottom: 1px solid #DADDE1; padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 12px; background-image: repeating-linear-gradient(135deg, #F3F5F7 0 1px, transparent 1px 10px)">
+<div style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase"><span style="color: #5F6368">S.05</span><span style="border-bottom: 2px solid #24262A">Your brief</span></div>
+<h3 style="margin: 0; font-weight: 750; font-size: 23px; line-height: 1.15; letter-spacing: -.01em">Something else slowing you down?</h3>
+<p style="margin: 0; font-size: 16px; color: #3C3F44">Tell us what your office repeats every week. If it repeats, we can usually build around it.</p>
+<a href="#contact" style="margin-top: auto; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; font-weight: 500; color: ${v.accent}">Start the conversation ↓</a>
+</div>
+</div>
+</section>
+
+<section id="works" style="border-top: 1px solid #DADDE1; padding: clamp(56px, 7vw, 104px) clamp(16px, 3vw, 40px); display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 56px">
+<div style="display: flex; flex-direction: column; gap: 18px; max-width: 820px">
+<h2 style="margin: 0; font-stretch: 100%; font-weight: 800; text-transform: uppercase; letter-spacing: -.02em; line-height: .95; font-size: clamp(32px, 4.2vw, 60px)">Every project is a building in <span class="mk">one world.</span></h2>
+</div>
+<p style="margin: 0; max-width: 46ch; font-size: 18px; line-height: 1.5; color: #3C3F44">ZOU Works is the project management tool we built for our own studio. Projects grow on open land as the team finishes real tasks, and the attention panel shows what needs you today. We tailor the same for other offices.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; border: 1px solid #24262A; border-radius: 6px; overflow: hidden; background: #FFFFFF">
+<div style="flex: 0 1 270px; min-width: 0; border-right: 1px solid #DADDE1; padding: 18px 16px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #5F6368">Attention</span>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #DADDE1">
+${(v.wList).map((w, $index) => html`
+<button type="button" onClick=${w.pick} aria-pressed=${w.on} style="display: flex; gap: 10px; align-items: flex-start; text-align: left; background: ${w.bg}; border: 0; border-bottom: 1px solid #DADDE1; padding: 10px 8px; min-height: 48px; cursor: pointer; font: inherit; color: #24262A">
+<span style="flex: none; margin-top: 6px; width: 9px; height: 9px; border-radius: 50%; background: ${w.dot}; border: 1.5px solid ${w.ring}"></span>
+<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+<span style="font-size: 15px; font-weight: 650; line-height: 1.25">${w.name}</span>
+<span style="font-size: 13px; line-height: 1.35; color: #5F6368">${w.why}</span>
+</span>
+</button>
+`)}
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; background-color: #FFFFFF; background-image: linear-gradient(#F3F5F7 1px, transparent 1px), linear-gradient(90deg, #F3F5F7 1px, transparent 1px); background-size: 20px 20px">
+<svg viewBox="0 0 800 540" style="display: block; width: 100%; height: auto" role="img" aria-label="Isometric world of sample projects grouped into four districts, each project drawn as a building at its current phase">
+${(v.wPaths).map((q, $index) => html`<path d=${q.d} fill=${q.fill} stroke=${q.stroke} stroke-width=${q.sw} stroke-dasharray=${q.dash} opacity=${q.op} stroke-linejoin="round" stroke-linecap="round"></path>`)}
+${(v.wTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx.a} dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500" fill=${tx.color}>${tx.s}</text>`)}
+</svg>
+<div style="position: absolute; left: 14px; bottom: 12px; display: flex; flex-wrap: wrap; gap: 6px 16px; pointer-events: none; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: #5F6368">
+<span>Dashed: planned</span><span>Solid: built so far</span><span>Crane: on site</span>
+</div>
+</div>
+</div>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Sample projects, for illustration. Pick one in the attention list to find it in the world.</span>
+</section>
+
+<section id="tool" style="border-top: 1px solid #DADDE1; background: ${v.tintSoft}; padding: clamp(56px, 7vw, 104px) clamp(16px, 3vw, 40px); display: flex; flex-direction: column; gap: 34px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-stretch: 100%; font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .92; font-size: clamp(32px, 4.2vw, 64px); max-width: 18ch">We write the tools we design with. <span class="mk">Try one.</span></h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: stretch">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; max-width: 40ch; font-size: 18px; line-height: 1.45; color: #3C3F44">A small slice of ZOU Site Layout, our AutoCAD toolbar. Move the sliders and the site lays itself out.</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<label for="zn" style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Plots <output style="font-weight: 500">${v.n}</output></label>
+<input id="zn" type="range" min="8" max="48" step="2" value=${v.n} onInput=${v.setN} style="width: 100%; height: 30px; accent-color: ${v.accent}" />
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<label for="zmx" style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Villas in the mix <output style="font-weight: 500">${v.mxLabel}</output></label>
+<input id="zmx" type="range" min="0" max="100" step="5" value=${v.mx} onInput=${v.setMx} style="width: 100%; height: 30px; accent-color: ${v.accent}" />
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<label for="zrd" style="display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Road width <output style="font-weight: 500">${v.rdLabel}</output></label>
+<input id="zrd" type="range" min="6" max="14" step="1" value=${v.rd} onInput=${v.setRd} style="width: 100%; height: 30px; accent-color: ${v.accent}" />
+</div>
+<button type="button" class="gh" onClick=${v.shuffle} style="align-self: flex-start; min-height: 44px; background: #FFFFFF; color: #24262A; border: 1px solid #24262A; padding: 12px 22px; cursor: pointer; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Shuffle the plots</button>
+<div aria-live="polite" style="display: flex; flex-wrap: wrap; border: 1px solid #24262A; background: #FFFFFF">
+<div style="flex: 1 1 100px; padding: 12px 14px; border-right: 1px solid #DADDE1; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1">${v.n}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Plots</span></div>
+<div style="flex: 1 1 100px; padding: 12px 14px; border-right: 1px solid #DADDE1; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1; color: ${v.accent}">${v.villas}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Villas</span></div>
+<div style="flex: 1 1 100px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1">${v.avg}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Avg m²</span></div>
+</div>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Demo only. Not the real toolbar.</span>
+</div>
+<div style="flex: 1.6 1 480px; min-width: 0; border: 1px solid #24262A; background: #FFFFFF; align-self: flex-start">
+<svg viewBox="0 0 900 600" style="display: block; width: 100%; height: auto" role="img" aria-label="Plan of a 120 by 80 metre site split into plots along a road">
+<path d=${v.plan.grid} fill="none" stroke="#24262A" stroke-opacity="0.07" stroke-width="1"></path>
+${(v.plan.plots).map((pt, $index) => html`
+<rect x=${pt.x} y=${pt.y} width=${pt.w} height=${pt.h} fill=${pt.fill} stroke="#24262A" stroke-width="1.2"></rect>
+${(pt.label) ? html`<text x=${pt.cx} y=${pt.cy} text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#24262A">${pt.no}</text>` : null}
+`)}
+<rect x=${v.plan.rx} y=${v.plan.ry} width=${v.plan.rw} height=${v.plan.rh} fill="#E6E8EB" stroke="#24262A" stroke-width="1.2"></rect>
+<path d=${v.plan.cl} fill="none" stroke="#24262A" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="10 8"></path>
+<rect x="90" y="60" width="720" height="480" fill="none" stroke="#24262A" stroke-width="2.5"></rect>
+<path d="M90 38H810M90 31V45M810 31V45" fill="none" stroke="#24262A" stroke-width="1"></path>
+<rect x="424" y="30" width="52" height="16" fill="#FFFFFF"></rect>
+<text x="450" y="38" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#24262A">120 M</text>
+<path d="M68 60V540M61 60H75M61 540H75" fill="none" stroke="#24262A" stroke-width="1"></path>
+<rect x="60" y="280" width="16" height="40" fill="#FFFFFF"></rect>
+<text x="68" y="300" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#24262A" transform="rotate(-90 68 300)">80 M</text>
+<path d="M846 66L853 84L839 84Z" fill="#24262A"></path>
+<text x="846" y="56" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#24262A">N</text>
+<rect x="90" y="558" width="14" height="14" fill=${v.tint} stroke="#24262A"></rect>
+<text x="112" y="566" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#3C3F44">VILLA PLOT, DOUBLE WIDTH</text>
+<rect x="320" y="558" width="14" height="14" fill="#FFFFFF" stroke="#24262A"></rect>
+<text x="342" y="566" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#3C3F44">STANDARD PLOT</text>
+</svg>
+</div>
+</div>
+</section>
+
+<section id="manifesto" style="border-top: 1px solid #DADDE1; padding: clamp(56px, 7vw, 104px) clamp(16px, 3vw, 40px) clamp(40px, 5vw, 72px); display: flex; flex-direction: column">
+<div class="mf" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1px solid #DADDE1; padding: 8px 0">
+<p style="margin: 0; font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 10.5vw, 168px); color: transparent; -webkit-text-stroke: 1.5px #24262A">We draw.</p>
+</div>
+<div class="mf" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1px solid #DADDE1; padding: 8px 0">
+<p style="margin: 0; font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 10.5vw, 168px); color: #24262A">We code.</p>
+</div>
+<div class="mf" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1px solid #DADDE1; padding: 8px 0">
+<p style="margin: 0; font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 10.5vw, 168px); color: transparent; -webkit-text-stroke: 1.5px #24262A">We print.</p>
+</div>
+<div class="mf" style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-bottom: 1px solid #DADDE1; padding: 8px 0">
+<p style="margin: 0; font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 10.5vw, 168px); color: #24262A">We build.</p>
+</div>
+</section>
+
+<section id="contact" style="background: ${v.pop}; border-top: 1px solid #24262A; overflow: hidden">
+<div class="mq" aria-hidden="true" style="padding: clamp(24px, 3vw, 40px) 0">
+<span style="font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 8vw, 132px); white-space: nowrap; padding-right: .4em; color: transparent; -webkit-text-stroke: 1.2px rgba(36,38,42,0.35)">Let us build the next layer /</span>
+<span style="font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 8vw, 132px); white-space: nowrap; padding-right: .4em; color: transparent; -webkit-text-stroke: 1.2px rgba(36,38,42,0.35)">Let us build the next layer /</span>
+<span style="font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 8vw, 132px); white-space: nowrap; padding-right: .4em; color: transparent; -webkit-text-stroke: 1.2px rgba(36,38,42,0.35)">Let us build the next layer /</span>
+<span style="font-stretch: 100%; font-weight: 900; text-transform: uppercase; line-height: .9; font-size: clamp(52px, 8vw, 132px); white-space: nowrap; padding-right: .4em; color: transparent; -webkit-text-stroke: 1.2px rgba(36,38,42,0.35)">Let us build the next layer /</span>
+</div>
+<div style="padding: 0 clamp(16px, 3vw, 40px) 40px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px">
+<img src="zou-logo.png" alt="ZOU" style="display: block; height: 104px; width: auto" />
+<h2 style="margin: 0; font-stretch: 100%; font-weight: 750; font-size: clamp(28px, 3vw, 44px); line-height: 1.1; max-width: 20ch">Start with a line. <span class="mk">We'll take it from there.</span></h2>
+<p style="margin: 0; max-width: 40ch; font-size: 17px; color: #3C3F44">Bring us a site, a brief or just a sketch.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<div style="flex: 1 1 200px; border-top: 2px solid #24262A; padding-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 19px; font-weight: 600; overflow-wrap: anywhere"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 400; text-transform: uppercase; color: #3C3F44">Email</span><a href="mailto:zoudesignservices@gmail.com">zoudesignservices@gmail.com</a></div>
+<div style="flex: 1 1 200px; border-top: 2px solid #24262A; padding-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 19px; font-weight: 600"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 400; text-transform: uppercase; color: #3C3F44">Phone</span><a href="tel:+919986985200">+91 99869 85200</a></div>
+<div style="flex: 1 1 200px; border-top: 2px solid #24262A; padding-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 19px; font-weight: 600"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 400; text-transform: uppercase; color: #3C3F44">Instagram</span><a href="https://www.instagram.com/zou_designs_/">@zou_designs_</a></div>
+<div style="flex: 1 1 200px; border-top: 2px solid #24262A; padding-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 19px; font-weight: 600"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 400; text-transform: uppercase; color: #3C3F44">YouTube</span><a href="https://www.youtube.com/watch?v=50ORRIU54s4">ZOU Designs Lab</a></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; border-top: 1px solid rgba(36,38,42,0.3); padding-top: 14px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44">
+<span>ZOU Designs Lab</span>
+<span>Chennai · Bangalore · India</span>
+</div>
+</div>
+</section>
+
+</div>`;
+class DCLogic extends preact.Component {
+  render() { return TEMPLATE(this.renderVals()); }
+}
+
+const ARC=(cx,cy,r,a0,a1,n)=>{const p=[];for(let i=0;i<=n;i++){const t=a0+(a1-a0)*i/n;p.push([cx+r*Math.cos(t),cy+r*Math.sin(t)])}return p};
+const LZ=[[0,0],[6,0],[6,1.4],[1.9,6.6],[6,6.6],[6,8],[0,8],[0,6.6],[4.1,1.4],[0,1.4]];
+const LOO=ARC(11,4,4,0,Math.PI*2,64).slice(0,-1),LOI=ARC(11,4,2.6,0,Math.PI*2,48).slice(0,-1);
+const LU=[[16,0],[17.4,0],...ARC(19.5,4.5,2.1,Math.PI,0,28),[21.6,0],[23,0],...ARC(19.5,4.5,3.5,0,Math.PI,36)];
+const LOOPS=[LZ,LOO,LOI,LU];
+const TOT=LOOPS.reduce((s,l)=>{for(let i=0;i<l.length;i++){const a=l[i],b=l[(i+1)%l.length];s+=Math.hypot(b[0]-a[0],b[1]-a[1])}return s},0);
+const R1=n=>Math.round(n*10)/10;
+const SM=t=>t*t*(3-2*t);
+const PROJ=(a,e,k,ox,oy)=>{const ca=Math.cos(a),sa=Math.sin(a),se=Math.sin(e),ce=Math.cos(e);return(x,y,z)=>{const dx=x-11.5,dy=y-4;return[ox+(dx*ca-dy*sa)*k,oy+(dx*sa+dy*ca)*k*se-z*k*ce]}};
+const SLICE=(P,z)=>{let d='';for(const l of LOOPS){l.forEach((p,i)=>{const q=P(p[0],p[1],z);d+=(i?'L':'M')+R1(q[0])+' '+R1(q[1])});d+='Z'}return d};
+const PARTIAL=(P,z,f)=>{let left=f*TOT,d='',end=null;for(let k=0;k<LOOPS.length&&left>0;k++){const l=LOOPS[k];let q=P(l[0][0],l[0][1],z);d+='M'+R1(q[0])+' '+R1(q[1]);for(let i=1;i<=l.length&&left>0;i++){const a=l[i-1],b=l[i%l.length],dd=Math.hypot(b[0]-a[0],b[1]-a[1]),t=Math.min(1,left/dd);q=P(a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,z);d+='L'+R1(q[0])+' '+R1(q[1]);end=q;left-=dd}}return{d,end}};
+const MIX=(a,b,t)=>{const h=s=>[1,3,5].map(i=>parseInt(s.slice(i,i+2),16));const x=h(a),y=h(b);return'#'+x.map((v,i)=>Math.round(v+(y[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+const RNG=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const INK='#24262A';
+const BLOB=(cx,cy,r,seed,n)=>{const rnd=RNG(seed),pts=[];for(let i=0;i<n;i++){const a=i/n*Math.PI*2,rr=r*(0.8+rnd()*0.34);pts.push([cx+Math.cos(a)*rr*1.18,cy+Math.sin(a)*rr*0.86])}
+  let d='M'+R1(pts[0][0])+' '+R1(pts[0][1]);for(let i=0;i<n;i++){const p0=pts[(i-1+n)%n],p1=pts[i],p2=pts[(i+1)%n],p3=pts[(i+2)%n];
+  d+='C'+R1(p1[0]+(p2[0]-p0[0])/6)+' '+R1(p1[1]+(p2[1]-p0[1])/6)+' '+R1(p2[0]-(p3[0]-p1[0])/6)+' '+R1(p2[1]-(p3[1]-p1[1])/6)+' '+R1(p2[0])+' '+R1(p2[1])}return d+'Z'};
+const BLOB_HERO=BLOB(760,250,190,3,11),BLOB_DISC=BLOB(400,330,215,9,10);
+
+/* ---- isometric line engine ---- */
+const B=(x,y,z,w,d,h,k,fl)=>({t:'b',x,y,z,w,d,h,k:k||'w',fl:fl||0});
+const LN=(pts,k,dash,closed)=>({t:'l',pts,k:k||'ink',dash:dash||'none',closed:!!closed});
+const TX=(p,s,k,a)=>({t:'x',p,s,k:k||'soft',a:a||'start'});
+const RECT=(x0,y0,x1,y1,z)=>[[x0,y0,z],[x1,y0,z],[x1,y1,z],[x0,y1,z]];
+const PTS=it=>it.t==='b'?[[it.x,it.y,it.z],[it.x+it.w,it.y,it.z],[it.x,it.y+it.d,it.z],[it.x+it.w,it.y+it.d,it.z],[it.x,it.y,it.z+it.h],[it.x+it.w,it.y,it.z+it.h],[it.x,it.y+it.d,it.z+it.h],[it.x+it.w,it.y+it.d,it.z+it.h]]:it.t==='l'?it.pts:[it.p];
+const FIT=(items,W,H,m)=>{let a=1e9,b=-1e9,c=1e9,d=-1e9;for(const it of items)for(const p of PTS(it)){const u=(p[0]-p[1])*0.866,v=(p[0]+p[1])*0.5-p[2];a=Math.min(a,u);b=Math.max(b,u);c=Math.min(c,v);d=Math.max(d,v)}const k=Math.min((W-2*m)/(b-a),(H-2*m)/(d-c));return{k,ox:W/2-k*(a+b)/2,oy:H/2-k*(c+d)/2}};
+const ISO=(items,fit,prog,accent,tint)=>{
+  const P=(x,y,z)=>[fit.ox+(x-y)*0.866*fit.k,fit.oy+((x+y)*0.5-z)*fit.k];
+  const S=p=>{const q=P(p[0],p[1],p[2]);return R1(q[0])+' '+R1(q[1])};
+  const pal={w:['#F2F4F6','#E3E6EA','#FFFFFF'],g:['#E5E8EC','#D7DBE0','#EEF1F4'],a:[MIX(tint,accent,0.14),MIX(tint,accent,0.28),tint]};
+  const n=items.length,paths=[],texts=[];let shown=0;
+  items.forEach((it,i)=>{
+    const t=Math.max(0,Math.min(1,(prog*(n+3)-i)/3));if(t<=0)return;shown++;
+    if(it.t==='b'){
+      const h=Math.max(0.02,it.h*SM(t)),{x,y,z,w,d}=it,tp=z+h,st=it.k==='a'?accent:INK,c=pal[it.k];
+      const faces=[[[x,y+d,z],[x+w,y+d,z],[x+w,y+d,tp],[x,y+d,tp]],[[x+w,y,z],[x+w,y+d,z],[x+w,y+d,tp],[x+w,y,tp]],[[x,y,tp],[x+w,y,tp],[x+w,y+d,tp],[x,y+d,tp]]];
+      faces.forEach((f,j)=>paths.push({d:'M'+f.map(S).join('L')+'Z',fill:c[j],stroke:st,sw:0.9,dash:'none',op:1}));
+      if(it.fl){let fd='';for(let zz=z+it.fl;zz<tp-0.05;zz+=it.fl)fd+='M'+S([x,y+d,zz])+'L'+S([x+w,y+d,zz])+'L'+S([x+w,y,zz]);if(fd)paths.push({d:fd,fill:'none',stroke:st,sw:0.7,dash:'none',op:0.6})}
+    }else if(it.t==='l'){
+      const stroke=it.k==='acc'?accent:it.k==='soft'?'#8A9097':INK;
+      paths.push({d:'M'+it.pts.map(S).join('L')+(it.closed?'Z':''),fill:'none',stroke,sw:it.k==='acc'?1.6:1,dash:it.dash,op:(it.k==='faint'?0.1:1)*t});
+    }else{const q=P(it.p[0],it.p[1],it.p[2]);texts.push({x:R1(q[0]),y:R1(q[1]),s:it.s,a:it.a,color:it.k==='acc'?accent:'#5F6368',op:t})}
+  });
+  return{paths,texts,shown,n};
+};
+
+/* ---- six discipline drawings ---- */
+const SCENES=[
+  [ // architecture
+    B(0,0,0,22,18,0.4,'g'),
+    LN([[1,16.5,0.4],[21,16.5,0.4]],'soft','4 4'),
+    B(2,2,0.4,16,11,3,'w',1.5),
+    B(3,3,3.4,8,8,7.5,'a',1.5),
+    B(12,3,3.4,5,6,4,'w',2),
+    B(7,13,2.4,6,2,0.4,'w'),
+    LN([[9,13,0.4],[9,13,2.4]],'ink'),LN([[11,13,0.4],[11,13,2.4]],'ink'),
+    TX([18.5,2.5,0.4],'N ↑','soft')
+  ],
+  [ // interiors
+    B(0,0,0,18,15,0.4,'g'),
+    B(0,0,0.4,18,0.6,8,'w'),
+    B(0,0.6,0.4,0.6,14.4,8,'w'),
+    LN([[10,0.6,3],[16,0.6,3],[16,0.6,7],[10,0.6,7]],'ink','none',true),
+    LN([[13,0.6,3],[13,0.6,7]],'ink'),LN([[10,0.6,5],[16,0.6,5]],'ink'),
+    LN([[0.6,5,3.5],[0.6,10,3.5],[0.6,10,6.5],[0.6,5,6.5]],'soft','none',true),
+    B(4,5.5,0.4,9,6,0.08,'a'),
+    B(3,1.4,0.4,8,0.9,3,'w'),
+    B(3,2.3,0.4,0.9,3,2,'w'),
+    B(3.9,2.3,0.4,6.2,3,1.2,'w'),
+    B(10.1,2.3,0.4,0.9,3,2,'w'),
+    B(5.5,7.2,0.4,4,2.6,1,'w'),
+    B(0.6,10,0.4,2.2,4.5,3.2,'w',1.6),
+    LN([[15,3,0.4],[15,3,5.5]],'ink'),
+    B(14.2,2.2,5.5,1.6,1.6,1.2,'a'),
+    B(14,10,0.4,2.4,2.4,2.2,'w')
+  ],
+  [ // design research
+    B(0,0,0,26,15,0.3,'g'),
+    B(1.5,1,0.3,1.4,1.4,2,'w'),B(3.5,1,0.3,1.4,1.4,3.5,'w'),B(5.5,1,0.3,1.4,1.4,2.8,'w'),B(7.5,1,0.3,1.4,1.4,5.5,'a'),B(9.5,1,0.3,1.4,1.4,4.2,'w'),
+    LN([[1,0.6,0.3],[1,0.6,7],],'soft'),LN([[1,0.6,0.3],[11.5,0.6,0.3]],'soft'),
+    B(1,7,0.3,6,6,0.5,'w'),B(2.5,8.5,0.8,3,3,2.5,'w',1.25),
+    B(9.5,7,0.3,6,6,0.5,'w'),B(10.5,8.5,0.8,1.2,3,3,'w'),B(11.7,8.5,0.8,2,1.2,3,'w'),
+    B(18,7,0.3,6,6,0.5,'w'),B(19.5,8.5,0.8,3,3,1.5,'a'),B(19.5,8.5,2.3,2,3,1.5,'a'),B(19.5,8.5,3.8,1,3,1.5,'a'),
+    LN([[7,10,0.8],[9.5,10,0.8]],'soft','3 3'),LN([[15.5,10,0.8],[18,10,0.8]],'acc','3 3'),
+    TX([1.2,13.6,0.8],'OPTION A'),TX([9.7,13.6,0.8],'OPTION B'),TX([18.2,13.6,0.8],'OPTION C · CHOSEN','acc')
+  ],
+  [ // tool development
+    B(1,0,0,16,0.6,10,'w'),
+    LN([[2,0.6,9],[8,0.6,9]],'ink'),LN([[3,0.6,8.2],[12,0.6,8.2]],'soft'),LN([[3,0.6,7.4],[10,0.6,7.4]],'soft'),LN([[4,0.6,6.6],[9,0.6,6.6]],'acc'),LN([[4,0.6,5.8],[14,0.6,5.8]],'soft'),LN([[3,0.6,5],[7,0.6,5]],'soft'),LN([[2,0.6,4.2],[10,0.6,4.2]],'ink'),
+    B(0,3,0,20,14,0.4,'g'),
+    B(2,4.4,0.4,1.6,1.6,1.6,'w'),B(4.3,4.4,0.4,1.6,1.6,1.6,'w'),B(6.6,4.4,0.4,1.6,1.6,1.6,'a'),B(8.9,4.4,0.4,1.6,1.6,1.6,'w'),B(11.2,4.4,0.4,1.6,1.6,1.6,'w'),B(13.5,4.4,0.4,1.6,1.6,1.6,'w'),
+    B(2,8,0.4,3,2.6,0.15,'w'),B(5,8,0.4,2,2.6,0.15,'w'),B(7,8,0.4,4,2.6,0.15,'a'),B(11,8,0.4,2,2.6,0.15,'w'),B(13,8,0.4,3,2.6,0.15,'w'),B(16,8,0.4,2,2.6,0.15,'w'),
+    LN([[2,11.5,0.4],[18,11.5,0.4]],'soft','6 4'),
+    B(2,12.4,0.4,2,2.6,0.15,'w'),B(4,12.4,0.4,4,2.6,0.15,'a'),B(8,12.4,0.4,2,2.6,0.15,'w'),B(10,12.4,0.4,2,2.6,0.15,'w'),B(12,12.4,0.4,3,2.6,0.15,'w'),B(15,12.4,0.4,3,2.6,0.15,'w')
+  ],
+  (()=>{ // 3d printing
+    const s=[B(2,2,0,14,14,1.2,'w'),B(2,2,1.2,1,1,13,'w'),B(15,2,1.2,1,1,13,'w'),B(3,2,13.2,12,1,1,'w'),B(2,3,13.2,1,12,1,'w'),B(4.5,4.5,1.2,9,9,0.4,'g')];
+    for(let i=0;i<14;i++){const sz=3.6+Math.sin(i/13*Math.PI)*1.2;s.push(B(9-sz/2,9-sz/2,1.6+i*0.4,sz,sz,0.4,i===13?'a':(i%2?'g':'w')))}
+    s.push(B(8,8,8.6,2,2,2,'w'),B(8.7,8.7,7.9,0.6,0.6,0.7,'a'),B(2,8.5,10.6,14,1,0.9,'w'),B(15,3,13.2,1,12,1,'w'),B(2,15,1.2,1,1,13,'w'),B(15,15,1.2,1,1,13,'w'),B(3,15,13.2,12,1,1,'w'));
+    return s;
+  })(),
+  [ // digital fabrication
+    B(0,0,0,20,13,1.2,'w'),
+    B(1,1,1.2,18,11,0.3,'g'),
+    LN(RECT(3,3,8,6,1.5),'soft','3 3',true),LN(RECT(10,3,16,5,1.5),'soft','3 3',true),LN(RECT(3,8,7,11,1.5),'soft','3 3',true),LN(RECT(9,7,17,10,1.5),'ink','none',true),
+    B(12,-1,0,1.2,1,7.5,'w'),
+    B(3,8,3,4,3,0.3,'w'),
+    B(3,3,4,5,3,0.3,'w'),
+    LN([[3,6,1.5],[3,6,4]],'soft','2 3'),LN([[8,6,1.5],[8,6,4]],'soft','2 3'),
+    B(10,3,5.5,6,2,0.3,'a'),
+    LN([[10,5,1.5],[10,5,5.5]],'acc','2 3'),LN([[16,5,1.5],[16,5,5.5]],'acc','2 3'),
+    B(12.1,8,4,1,1,3.5,'w'),
+    LN([[12.6,8.5,4],[12.6,8.5,1.5]],'acc'),
+    B(12,-1,7.5,1.2,15,1.2,'w'),
+    B(12,13,0,1.2,1,7.5,'w')
+  ]
+];
+const DISC=[['Architecture','Buildings, masterplans and site layouts, from first study to drawings.'],['Interiors','Spaces, furniture and materials designed together as one thing.'],['Design research','Studies that test an idea before it is built, AI in design included.'],['Tool development','Scripts and plug-ins that remove repeat work from drawing offices.'],['3D printing','Study models, joints and prototypes printed from the files we draw.'],['Digital fabrication','Parametric workflows that take a drawing file to a finished part.']];
+const DARIA=['Isometric line drawing of a building on its site, with a highlighted tower','Isometric line drawing of a furnished room with sofa, rug, table and lamp','Isometric line drawing of three study models on boards beside a bar chart, option C chosen','Isometric line drawing of a code screen and toolbar generating a plot layout','Isometric line drawing of a 3D printer printing an object layer by layer','Isometric line drawing of a CNC bed with cut parts lifting off the sheet'];
+
+/* ---- ZOU Works world ---- */
+const PHASES=['Brief','Design','Drawings','BOQ','Site','Handover'];
+const DIST=[{n:'Architecture',x:2,y:2,w:16,d:11},{n:'Interiors',x:22,y:2,w:16,d:11},{n:'Art installation',x:2,y:17,w:16,d:12},{n:'Digital fabrication',x:22,y:17,w:16,d:12}];
+const WP=[
+  {name:'Courtyard house',topic:'Architecture',x:4,y:4,w:6,d:6,h:6,stage:4,hrs:34,team:'AK · RM',due:'Site visit, Tuesday',why:'Site visit due Tuesday',attn:2},
+  {name:'Villa layout',topic:'Architecture',x:12,y:5,w:4,d:5,h:8,stage:2,hrs:18,team:'SN',due:'Drawing set, Friday',why:'Vendor quotes missing',attn:1},
+  {name:'Office interior',topic:'Interiors',x:24,y:4,w:7,d:6,h:4,stage:3,hrs:41,team:'PK · AK · JM',due:'Client review, today',why:'Client review today',attn:2},
+  {name:'Retail fit-out',topic:'Interiors',x:33,y:5,w:3.5,d:4,h:4,stage:1,hrs:9,team:'JM',due:'Concept, next Monday',why:'On track',attn:0},
+  {name:'Jaali pavilion',topic:'Art installation',x:6,y:19,w:6,d:6,h:5,stage:5,hrs:62,team:'RM · SN',due:'Archive the files',why:'Handed over',attn:0},
+  {name:'CNC screen panels',topic:'Digital fabrication',x:25,y:19,w:6,d:4,h:3,stage:3,hrs:22,team:'PK',due:'Check cut files, Thursday',why:'Cut files to check',attn:1},
+  {name:'Joinery prototypes',topic:'Digital fabrication',x:33,y:22,w:3,d:3,h:3,stage:0,hrs:2,team:'AK',due:'Brief sign-off, this week',why:'Brief needs sign-off',attn:1}
+];
+const TOPZ=p=>p.stage===0?0.25:p.stage===1?p.h:0.25+p.h*[0,0,0.25,0.5,0.8,1][p.stage];
+const WORLD=sel=>{
+  const it=[];
+  for(let x=0;x<=40;x+=4)it.push(LN([[x,0,0],[x,32,0]],'faint'));
+  for(let y=0;y<=32;y+=4)it.push(LN([[0,y,0],[40,y,0]],'faint'));
+  DIST.forEach(D=>{it.push(B(D.x,D.y,0,D.w,D.d,0.25,'g'));it.push(TX([D.x+0.3,D.y+D.d+1.8,0],D.n.toUpperCase()))});
+  const order=WP.map((p,i)=>({p,i})).sort((a,b)=>(a.p.x+a.p.w/2+a.p.y+a.p.d/2)-(b.p.x+b.p.w/2+b.p.y+b.p.d/2));
+  order.forEach(({p,i})=>{
+    const on=i===sel,k=on?'a':'w',lk=on?'acc':'soft',{x,y,w,d,h,stage}=p;
+    const wire=(z0,z1)=>{it.push(LN(RECT(x,y,x+w,y+d,z1),lk,'3 3',true));[[x,y+d],[x+w,y+d],[x+w,y]].forEach(c=>it.push(LN([[c[0],c[1],z0],[c[0],c[1],z1]],lk,'3 3')))};
+    if(stage===0)it.push(LN(RECT(x,y,x+w,y+d,0.25),lk,'4 3',true));
+    else if(stage===1){it.push(LN(RECT(x,y,x+w,y+d,0.25),lk,'none',true));wire(0.25,h)}
+    else{const bh=h*[0,0,0.25,0.5,0.8,1][stage];it.push(B(x,y,0.25,w,d,bh,k,stage===5?1.5:0));if(stage<5)wire(0.25+bh,h)}
+    if(stage===4){const cx=x+w+0.8;it.push(LN([[cx,y+0.5,0.25],[cx,y+0.5,h+3]],'ink'));it.push(LN([[cx-w*0.9,y+0.5,h+3],[cx+2,y+0.5,h+3]],'ink'));it.push(LN([[cx-w*0.6,y+0.5,h+3],[cx-w*0.6,y+0.5,h+1.2]],'soft'))}
+    if(on){const cx=x+w/2,cy=y+d/2,tz=TOPZ(p);it.push(LN([[cx,cy,tz],[cx,cy,tz+3]],'acc'));it.push(TX([cx,cy,tz+3.9],p.name.toUpperCase(),'acc','middle'))}
+  });
+  return it;
+};
+const WFIT=FIT(WORLD(-1).concat(WP.map(p=>TX([p.x+p.w/2,p.y+p.d/2,Math.max(TOPZ(p),p.stage===4?p.h+3:0)+4.4],''))),800,540,30);
+const SFIT=SCENES.map(s=>FIT(s,720,620,56));
+
+class Component extends DCLogic {
+  state = { p: 0, act: 0, picked: false, n: 24, mx: 40, rd: 9, seed: 7, show: false, cx: 0, cy: 0, lx: 0, ly: 0, coord: '', tick: 0, wsel: 2, wmsg: '' };
+  cur = { a: -0.42, e: 0.62 };
+  bp = 0; mouse = null; raf = 0; last = 0; t0 = 0; bt0 = 0;
+
+  componentDidMount() {
+    this.rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.onRM = () => { this.kick(); };
+    if (this.rm.addEventListener) this.rm.addEventListener('change', this.onRM);
+    this.t0 = performance.now(); this.bt0 = this.t0;
+    this.kick();
+    this.cyc = setInterval(() => { if (!this.rm.matches && !this.state.picked) { this.bt0 = performance.now(); this.setState({ act: (this.state.act + 1) % 6 }); this.kick(); } }, 4600);
+  }
+  componentWillUnmount() {
+    if (this.raf) cancelAnimationFrame(this.raf);
+    clearInterval(this.cyc);
+    if (this.rm && this.rm.removeEventListener) this.rm.removeEventListener('change', this.onRM);
+  }
+  kick() { if (!this.raf) this.raf = requestAnimationFrame((t) => this.step(t)); }
+  step(now) {
+    this.raf = 0;
+    const rm = this.rm && this.rm.matches;
+    const p = rm ? 1 : Math.min(1, (now - this.t0) / 4600);
+    this.bp = rm ? 1 : Math.min(1, (now - this.bt0) / 1700);
+    const m = this.mouse;
+    const ta = -0.42 + (m ? m[0] * 0.6 : 0), te = 0.62 + (m ? m[1] * 0.24 : 0);
+    if (rm) { this.cur.a = ta; this.cur.e = te; }
+    else { this.cur.a += (ta - this.cur.a) * 0.1; this.cur.e += (te - this.cur.e) * 0.1; }
+    const moving = p < 1 || this.bp < 1 || Math.abs(ta - this.cur.a) > 0.0006 || Math.abs(te - this.cur.e) > 0.0006;
+    if (!moving) { this.cur.a = ta; this.cur.e = te; }
+    if (now - this.last > 30 || !moving) { this.last = now; this.setState({ p, tick: now }); }
+    if (moving) this.raf = requestAnimationFrame((t) => this.step(t));
+  }
+
+  heroMove = (e) => {
+    const r = e.currentTarget.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    this.mouse = [x / r.width - 0.5, y / r.height - 0.5];
+    const sx = Math.round(x / r.width * 1200), sy = Math.round(y / r.height * 540);
+    this.setState({ show: true, cx: Math.round(x), cy: Math.round(y), lx: Math.round(x > r.width - 190 ? x - 176 : x + 14), ly: Math.round(y > r.height - 40 ? y - 30 : y + 14), coord: 'X ' + String(sx).padStart(4, '0') + '  Y ' + String(sy).padStart(4, '0') });
+    this.kick();
+  };
+  heroLeave = () => { this.mouse = null; this.setState({ show: false }); this.kick(); };
+  reprint = () => { this.t0 = performance.now(); this.kick(); };
+  setN = (e) => this.setState({ n: +e.target.value });
+  setMx = (e) => this.setState({ mx: +e.target.value });
+  setRd = (e) => this.setState({ rd: +e.target.value });
+  shuffle = () => this.setState({ seed: (this.state.seed * 16807 + 11) % 2147483647 });
+
+  hero() {
+    const W = 1200, H = 540, N = 26, DZ = 0.14, p = this.state.p;
+    const a = this.cur.a, e = this.cur.e, ce = Math.cos(e);
+    const k = Math.min(W * 0.7 / 25, H * 0.62 / 11);
+    const P = PROJ(a, e, k, W / 2, H * 0.5 + N * DZ * ce * k * 0.5);
+    let floor = '';
+    for (let i = -4; i <= 27; i++) { const u = P(i, -4, 0), v = P(i, 12, 0); floor += 'M' + R1(u[0]) + ' ' + R1(u[1]) + 'L' + R1(v[0]) + ' ' + R1(v[1]); }
+    for (let j = -4; j <= 12; j++) { const u = P(-4, j, 0), v = P(27, j, 0); floor += 'M' + R1(u[0]) + ' ' + R1(u[1]) + 'L' + R1(v[0]) + ' ' + R1(v[1]); }
+    const lc = p * N, full = Math.floor(lc), fr = lc - full, layers = [];
+    for (let i = 0; i < full; i++) {
+      const top = i === full - 1;
+      layers.push({ d: SLICE(P, i * DZ), fill: top ? '#FFFFFF' : MIX('#E3E6E9', '#FBFBFC', i / N), stroke: top ? INK : 'rgba(36,38,42,0.3)', sw: top ? 1.3 : 0.8 });
+    }
+    let noz = { show: false, part: '', rod: '', head: '', x: 0, y: 0 };
+    if (full < N && fr > 0) {
+      const pr = PARTIAL(P, full * DZ, fr);
+      if (pr.end) {
+        const x = R1(pr.end[0]), y = R1(pr.end[1]);
+        noz = { show: true, part: pr.d, rod: 'M' + x + ' ' + (y - 24) + 'V0', head: 'M' + (x - 12) + ' ' + (y - 24) + 'H' + (x + 12) + 'L' + x + ' ' + (y - 5) + 'Z', x, y };
+      }
+    }
+    const L = Math.min(N, full + (fr > 0 ? 1 : 0));
+    return { floor, layers, noz, status: p >= 1 ? 'Complete' : 'Printing', layerLabel: 'Layer ' + String(L).padStart(2, '0') + ' / ' + N, zLabel: 'Z ' + (L * 0.2).toFixed(2) + ' mm' };
+  }
+
+  plan(tint) {
+    const { n, mx, rd, seed } = this.state;
+    const r = RNG(seed), SW = 120, SD = 80, d = (SD - rd) / 2, rows = [Math.ceil(n / 2), Math.floor(n / 2)], s = 6, ox = 90, oy = 60;
+    let vill = 0, no = 1; const plots = [];
+    rows.forEach((cnt, ri) => {
+      const v = Math.round(cnt * mx / 100); vill += v;
+      const ty = Array.from({ length: cnt }, (_, i) => i < v);
+      for (let i = ty.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); const t = ty[i]; ty[i] = ty[j]; ty[j] = t; }
+      const sum = ty.reduce((acc, b) => acc + (b ? 2 : 1), 0), u = SW / sum; let x = 0; const y = ri ? d + rd : 0;
+      ty.forEach((isV) => {
+        const w = u * (isV ? 2 : 1), px = ox + x * s, py = oy + y * s, pw = w * s, ph = d * s;
+        plots.push({ x: R1(px), y: R1(py), w: R1(pw), h: R1(ph), fill: isV ? tint : '#FFFFFF', label: pw > 22, no: String(no).padStart(2, '0'), cx: R1(px + pw / 2), cy: R1(py + ph / 2) });
+        no++; x += w;
+      });
+    });
+    let grid = '';
+    for (let gx = 0; gx <= 900; gx += 60) grid += 'M' + gx + ' 0V600';
+    for (let gy = 0; gy <= 600; gy += 60) grid += 'M0 ' + gy + 'H900';
+    const cy = R1(oy + (d + rd / 2) * s);
+    return { plan: { plots, grid, rx: ox, ry: R1(oy + d * s), rw: SW * s, rh: R1(rd * s), cl: 'M' + ox + ' ' + cy + 'H' + (ox + SW * s) }, villas: vill, avg: Math.round(SW * d * 2 / n) };
+  }
+
+  works(accent, tint, pop) {
+    const sel = this.state.wsel, p = WP[sel];
+    const r = ISO(WORLD(sel), WFIT, 1, accent, tint);
+    const wList = WP.map((q, i) => ({ q, i })).sort((a, b) => b.q.attn - a.q.attn).map(({ q, i }) => ({
+      name: q.name, why: q.why, on: i === sel, bg: i === sel ? tint : 'transparent',
+      dot: q.attn === 2 ? pop : q.attn === 1 ? '#FFFFFF' : '#C4C9CE', ring: q.attn === 2 ? INK : q.attn === 1 ? INK : '#C4C9CE',
+      pick: () => this.setState({ wsel: i, wmsg: '' })
+    }));
+    const wActs = ['Add task', 'Log hours', 'Open folder', 'Timeline'].map((label) => ({ label, go: () => this.setState({ wmsg: 'In ZOU Works, "' + label + '" opens here for ' + WP[this.state.wsel].name + '.' }) }));
+    return {
+      wPaths: r.paths, wTexts: r.texts, wList, wActs, wMsg: this.state.wmsg,
+      wd: { name: p.name, topic: p.topic, phase: 'Phase ' + (p.stage + 1) + ' of 6 · ' + PHASES[p.stage], steps: PHASES.map((_, i) => ({ c: i < p.stage ? INK : i === p.stage ? accent : '#E3E6EA' })), hrs: p.hrs + ' h', team: p.team, due: p.due, folder: 'ZOU / ' + p.topic + ' / ' + p.name }
+    };
+  }
+
+  renderVals() {
+    const accent0 = this.props.accent ?? '#2F7F78';
+    const accent = /^#[0-9a-fA-F]{6}$/.test(accent0) ? accent0 : '#2F7F78';
+    const tint = MIX(accent, '#FFFFFF', 0.84);
+    const pop0 = this.props.pop ?? '#F7D07A';
+    const pop = /^#[0-9a-fA-F]{6}$/.test(pop0) ? pop0 : '#F7D07A';
+    const popSoft = MIX(pop, '#FFFFFF', 0.72), tintSoft = MIX(accent, '#FFFFFF', 0.93);
+    const s = this.state;
+    const disc = DISC.map((x, i) => ({ num: '0' + (i + 1), name: x[0], desc: x[1], on: i === s.act, numColor: i === s.act ? accent : '#5F6368', nameColor: i === s.act ? accent : INK, pick: () => { this.bt0 = performance.now(); this.setState({ act: i, picked: true }); this.kick(); } }));
+    const dr = ISO(SCENES[s.act], SFIT[s.act], this.bp, accent, tint);
+    return Object.assign(
+      { accent, tint, pop, popSoft, tintSoft, blobHero: BLOB_HERO, blobDisc: BLOB_DISC, accentLine: accent + '59', disc, show: s.show, cx: s.cx, cy: s.cy, lx: s.lx, ly: s.ly, coord: s.coord, n: s.n, mx: s.mx, rd: s.rd, mxLabel: s.mx + '%', rdLabel: s.rd + ' m', heroMove: this.heroMove, heroLeave: this.heroLeave, reprint: this.reprint, setN: this.setN, setMx: this.setMx, setRd: this.setRd, shuffle: this.shuffle,
+        dPaths: dr.paths, dTexts: dr.texts, dStatus: dr.shown < dr.n ? 'Building' : 'Complete', dLayer: 'Layer ' + String(dr.shown).padStart(2, '0') + ' / ' + String(dr.n).padStart(2, '0'), discName: DISC[s.act][0], discNo: '0' + (s.act + 1), discAria: DARIA[s.act] },
+      this.hero(), this.plan(tint), this.works(accent, tint, pop)
+    );
+  }
+}
+
+preact.render(preact.h(Component, {}), document.getElementById('app'));
+</script>
+</body>
+</html>
