@@ -9,12 +9,12 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 body{margin:0;background:#FFFFFF}
+a{color:#24262A}a:hover{color:#2F7F78}
+.nl{text-decoration:none}
 html{scroll-behavior:smooth}
 .topbar{background:#FFFFFF;border-bottom:1px solid #ECEEF1}
 section[id]{scroll-margin-top:96px}
 @media (min-width:900px){.oneline{white-space:nowrap}}
-a{color:#24262A}a:hover{color:#2F7F78}
-.nl{text-decoration:none}
 .mf p{transition:color .25s}
 .mf:hover p{color:var(--pop) !important;-webkit-text-stroke:1.5px #24262A !important}
 .mq{display:flex;width:max-content;animation:mq 34s linear infinite}
@@ -28,6 +28,9 @@ a{color:#24262A}a:hover{color:#2F7F78}
 @keyframes pl{0%{opacity:.9;transform:scale(1)}18%{opacity:0;transform:scale(1.9)}100%{opacity:0}}
 .tv{animation:tv 2.6s linear infinite}
 @keyframes tv{to{stroke-dashoffset:-306}}
+.scx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.mo{display:none !important}
+@media (max-width:640px){.nx,.hx,.tbx{display:none !important}.mo{display:block !important}.scsvg{min-width:680px}.lt{font-size:17px}.lnum{font-size:16px}.attn{flex:1 1 100% !important;border-right:0 !important;border-bottom:1px solid #DADDE1}}
 @media (prefers-reduced-motion:reduce){.mq,.trk,.pl,.tv,.mk{animation:none}.mf p{transition:none}}
 </style>
 </head>
@@ -48,17 +51,17 @@ const TEMPLATE = (v) => html`<div style="--pop: ${v.pop}; font-family: 'Archivo'
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #5F6368">Designs Lab</span>
 </a>
 <nav aria-label="Sections" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">
-<a class="nl" href="#disciplines">Disciplines</a>
-<a class="nl" href="#services">Services</a>
-<a class="nl" href="#works">ZOU Works</a>
-<a class="nl" href="#tool">Try a tool</a>
+<a class="nl nx" href="#disciplines">Disciplines</a>
+<a class="nl nx" href="#services">Services</a>
+<a class="nl nx" href="#works">ZOU Works</a>
+<a class="nl nx" href="#tool">Try a tool</a>
 <a class="nl gh" href="#contact" style="border: 1px solid #24262A; border-radius: 999px; padding: 11px 18px; color: #24262A; background: ${v.pop}">Talk to us</a>
 </nav>
 </header>
 
 <section id="top" style="padding: 4px clamp(16px, 3vw, 40px) 0">
 <div onPointerMove=${v.heroMove} onPointerLeave=${v.heroLeave} style="position: relative; border: 1px solid #DADDE1; border-radius: 6px; overflow: hidden; cursor: crosshair; touch-action: pan-y; background-color: #FFFFFF; background-image: linear-gradient(#ECEEF1 1px, transparent 1px), linear-gradient(90deg, #ECEEF1 1px, transparent 1px), linear-gradient(#F6F7F8 1px, transparent 1px), linear-gradient(90deg, #F6F7F8 1px, transparent 1px); background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px">
-<svg viewBox="0 0 1200 540" style="display: block; width: 100%; height: auto; overflow: hidden" role="img" aria-label="The letters Z O U printed as a 3D object, one layer at a time">
+<svg viewBox=${v.heroVB} style="display: block; width: 100%; height: auto; overflow: hidden" role="img" aria-label="The letters Z O U printed as a 3D object, one layer at a time">
 <path d=${v.blobHero} fill=${v.pop} opacity="0.5"></path>
 <path d=${v.floor} fill="none" stroke="#24262A" stroke-opacity="0.08" stroke-width="1"></path>
 ${(v.layers).map((l, $index) => html`<path d=${l.d} fill=${l.fill} fill-rule="evenodd" stroke=${l.stroke} stroke-width=${l.sw} stroke-linejoin="round"></path>`)}
@@ -71,12 +74,12 @@ ${(v.noz.show) ? html`
 </svg>
 <div style="position: absolute; top: 16px; left: 18px; display: flex; flex-direction: column; gap: 4px; pointer-events: none; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44">
 <span style="display: flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: ${v.pop}; box-shadow: 0 0 0 1px #24262A"></span>${v.status}</span>
-<span>${v.layerLabel}</span>
-<span>${v.zLabel}</span>
+<span class="hx">${v.layerLabel}</span>
+<span class="hx">${v.zLabel}</span>
 </div>
-<div style="position: absolute; top: 16px; right: 18px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44; text-align: right">
-<span>Nozzle 0.4 mm</span>
-<span>Move to orbit</span>
+<div class="hx" style="position: absolute; top: 16px; right: 18px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #3C3F44; text-align: right">
+<span class="hx">Nozzle 0.4 mm</span>
+<span class="hx">Move to orbit</span>
 <button type="button" class="gh" onClick=${v.reprint} style="margin-top: 8px; min-height: 44px; background: #FFFFFF; color: #24262A; border: 1px solid #24262A; padding: 8px 16px; cursor: pointer; font: inherit; letter-spacing: .06em; text-transform: uppercase">Reprint</button>
 </div>
 ${(v.show) ? html`
@@ -84,7 +87,7 @@ ${(v.show) ? html`
 <div style="position: absolute; top: ${v.cy}px; left: 0; right: 0; height: 1px; background: ${v.accentLine}; pointer-events: none"></div>
 <div style="position: absolute; left: ${v.lx}px; top: ${v.ly}px; pointer-events: none; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: ${v.accent}; background: #FFFFFF; padding: 2px 6px; border: 1px solid #DADDE1; border-radius: 3px; white-space: nowrap">${v.coord}</div>
 ` : null}
-<div style="position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: auto auto; border-top: 1px solid #24262A; border-left: 1px solid #24262A; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #24262A">
+<div class="tbx" style="position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: auto auto; border-top: 1px solid #24262A; border-left: 1px solid #24262A; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #24262A">
 <div style="grid-row: span 2; display: flex; align-items: center; padding: 6px 14px; font-weight: 500; border-right: 1px solid #24262A">ZOU</div>
 <div style="padding: 6px 14px; border-bottom: 1px solid #DADDE1">Drawing: ZOU, printed</div>
 <div style="padding: 6px 14px">Scale 1:1</div>
@@ -125,7 +128,7 @@ ${(v.dTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx
 <span style="display: flex; align-items: center; gap: 8px"><span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: ${v.pop}; box-shadow: 0 0 0 1px #24262A"></span>${v.dStatus}</span>
 <span>${v.dLayer}</span>
 </div>
-<div style="position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: auto auto; border-top: 1px solid #24262A; border-left: 1px solid #24262A; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #24262A">
+<div class="tbx" style="position: absolute; right: 0; bottom: 0; display: grid; grid-template-columns: auto auto; border-top: 1px solid #24262A; border-left: 1px solid #24262A; background: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #24262A">
 <div style="grid-row: span 2; display: flex; align-items: center; padding: 6px 14px; font-weight: 500; border-right: 1px solid #24262A">ZOU</div>
 <div style="padding: 6px 14px; border-bottom: 1px solid #DADDE1">Drawing: ${v.discName}</div>
 <div style="padding: 6px 14px">${v.discNo} of 06</div>
@@ -154,20 +157,20 @@ ${(v.dTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx
 <text x="240" y="180" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5F6368">AT THE CENTRE</text>
 <circle class="pl" cx="240" cy="50" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 0s"></circle>
 <circle cx="240" cy="50" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
-<text x="240" y="51" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">01</text>
-<text x="240" y="14" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">SIT WITH YOU</text>
+<text x="240" y="51" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lnum" font-size="13" font-weight="500" fill="#24262A">01</text>
+<text x="240" y="14" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lt" font-size="12" font-weight="500" fill="#3C3F44">SIT WITH YOU</text>
 <circle class="pl" cx="350" cy="160" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 1.5s"></circle>
 <circle cx="350" cy="160" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
-<text x="350" y="161" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">02</text>
-<text x="350" y="200" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">MAP THE WORK</text>
+<text x="350" y="161" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lnum" font-size="13" font-weight="500" fill="#24262A">02</text>
+<text x="350" y="200" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lt" font-size="12" font-weight="500" fill="#3C3F44">MAP THE WORK</text>
 <circle class="pl" cx="240" cy="270" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 3s"></circle>
 <circle cx="240" cy="270" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
-<text x="240" y="271" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">03</text>
-<text x="240" y="312" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">BUILD AROUND YOU</text>
+<text x="240" y="271" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lnum" font-size="13" font-weight="500" fill="#24262A">03</text>
+<text x="240" y="312" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lt" font-size="12" font-weight="500" fill="#3C3F44">BUILD AROUND YOU</text>
 <circle class="pl" cx="130" cy="160" r="22" fill="none" stroke=${v.accent} stroke-width="2" style="animation-delay: 4.5s"></circle>
 <circle cx="130" cy="160" r="22" fill="#FFFFFF" stroke="#24262A" stroke-width="1.3"></circle>
-<text x="130" y="161" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="500" fill="#24262A">04</text>
-<text x="130" y="200" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#3C3F44">TRAIN & HAND OVER</text>
+<text x="130" y="161" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lnum" font-size="13" font-weight="500" fill="#24262A">04</text>
+<text x="130" y="200" text-anchor="middle" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" class="lt" font-size="12" font-weight="500" fill="#3C3F44">TRAIN & HAND OVER</text>
 </svg>
 <figcaption style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #5F6368; text-align: center">How every engagement runs</figcaption>
 </figure>
@@ -214,8 +217,9 @@ ${(v.dTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx
 </div>
 <p style="margin: 0; max-width: 46ch; font-size: 18px; line-height: 1.5; color: #3C3F44">ZOU Works is the project management tool we built for our own studio. Projects grow on open land as the team finishes real tasks, and the attention panel shows what needs you today. We tailor the same for other offices.</p>
 </div>
+<span class="mo" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #3C3F44">Swipe the world sideways to explore →</span>
 <div style="display: flex; flex-wrap: wrap; border: 1px solid #24262A; border-radius: 6px; overflow: hidden; background: #FFFFFF">
-<div style="flex: 0 1 270px; min-width: 0; border-right: 1px solid #DADDE1; padding: 18px 16px; display: flex; flex-direction: column; gap: 12px">
+<div class="attn" style="flex: 0 1 270px; min-width: 0; border-right: 1px solid #DADDE1; padding: 18px 16px; display: flex; flex-direction: column; gap: 12px">
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #5F6368">Attention</span>
 <div style="display: flex; flex-direction: column; border-top: 1px solid #DADDE1">
 ${(v.wList).map((w, $index) => html`
@@ -229,8 +233,8 @@ ${(v.wList).map((w, $index) => html`
 `)}
 </div>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; position: relative; background-color: #FFFFFF; background-image: linear-gradient(#F3F5F7 1px, transparent 1px), linear-gradient(90deg, #F3F5F7 1px, transparent 1px); background-size: 20px 20px">
-<svg viewBox="0 0 800 540" style="display: block; width: 100%; height: auto" role="img" aria-label="Isometric world of sample projects grouped into four districts, each project drawn as a building at its current phase">
+<div class="scx" style="flex: 1 1 440px; min-width: 0; position: relative; background-color: #FFFFFF; background-image: linear-gradient(#F3F5F7 1px, transparent 1px), linear-gradient(90deg, #F3F5F7 1px, transparent 1px); background-size: 20px 20px">
+<svg class="scsvg" viewBox="0 0 800 540" style="display: block; width: 100%; height: auto" role="img" aria-label="Isometric world of sample projects grouped into four districts, each project drawn as a building at its current phase">
 ${(v.wPaths).map((q, $index) => html`<path d=${q.d} fill=${q.fill} stroke=${q.stroke} stroke-width=${q.sw} stroke-dasharray=${q.dash} opacity=${q.op} stroke-linejoin="round" stroke-linecap="round"></path>`)}
 ${(v.wTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx.a} dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500" fill=${tx.color} stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" paint-order="stroke">${tx.s}</text>`)}
 </svg>
@@ -263,14 +267,16 @@ ${(v.wTexts).map((tx, $index) => html`<text x=${tx.x} y=${tx.y} text-anchor=${tx
 </div>
 <button type="button" class="gh" onClick=${v.shuffle} style="align-self: flex-start; min-height: 44px; background: #FFFFFF; color: #24262A; border: 1px solid #24262A; padding: 12px 22px; cursor: pointer; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase">Shuffle the plots</button>
 <div aria-live="polite" style="display: flex; flex-wrap: wrap; border: 1px solid #24262A; background: #FFFFFF">
-<div style="flex: 1 1 100px; padding: 12px 14px; border-right: 1px solid #DADDE1; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1">${v.n}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Plots</span></div>
-<div style="flex: 1 1 100px; padding: 12px 14px; border-right: 1px solid #DADDE1; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1; color: ${v.accent}">${v.villas}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Villas</span></div>
-<div style="flex: 1 1 100px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1">${v.avg}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Avg m²</span></div>
+<div style="flex: 1 1 80px; padding: 12px 14px; border-right: 1px solid #DADDE1; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1">${v.n}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Plots</span></div>
+<div style="flex: 1 1 80px; padding: 12px 14px; border-right: 1px solid #DADDE1; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1; color: ${v.accent}">${v.villas}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Villas</span></div>
+<div style="flex: 1 1 80px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px"><strong style="font-stretch: 100%; font-weight: 800; font-size: 28px; line-height: 1">${v.avg}</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Avg m²</span></div>
 </div>
 <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #5F6368">Demo only. Not the real toolbar.</span>
 </div>
-<div style="flex: 1.6 1 480px; min-width: 0; border: 1px solid #24262A; background: #FFFFFF; align-self: flex-start">
-<svg viewBox="0 0 900 600" style="display: block; width: 100%; height: auto" role="img" aria-label="Plan of a 120 by 80 metre site split into plots along a road">
+<div style="flex: 1.6 1 480px; min-width: 0; align-self: flex-start; display: flex; flex-direction: column; gap: 8px">
+<span class="mo" style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; text-transform: uppercase; color: #3C3F44">Swipe sideways to see the whole plan →</span>
+<div class="scx" style="border: 1px solid #24262A; background: #FFFFFF">
+<svg class="scsvg" viewBox="0 0 900 600" style="display: block; width: 100%; height: auto" role="img" aria-label="Plan of a 120 by 80 metre site split into plots along a road">
 <path d=${v.plan.grid} fill="none" stroke="#24262A" stroke-opacity="0.07" stroke-width="1"></path>
 ${(v.plan.plots).map((pt, $index) => html`
 <rect x=${pt.x} y=${pt.y} width=${pt.w} height=${pt.h} fill=${pt.fill} stroke="#24262A" stroke-width="1.2"></rect>
@@ -292,6 +298,7 @@ ${(pt.label) ? html`<text x=${pt.cx} y=${pt.cy} text-anchor="middle" dominant-ba
 <rect x="320" y="558" width="14" height="14" fill="#FFFFFF" stroke="#24262A"></rect>
 <text x="342" y="566" dominant-baseline="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#3C3F44">STANDARD PLOT</text>
 </svg>
+</div>
 </div>
 </div>
 </section>
@@ -504,6 +511,10 @@ class Component extends DCLogic {
     this.rm = window.matchMedia('(prefers-reduced-motion: reduce)');
     this.onRM = () => { this.kick(); };
     if (this.rm.addEventListener) this.rm.addEventListener('change', this.onRM);
+    this.mqN = window.matchMedia('(max-width: 640px)');
+    this.onMQ = () => this.setState({ narrow: this.mqN.matches });
+    if (this.mqN.addEventListener) this.mqN.addEventListener('change', this.onMQ);
+    this.onMQ();
     this.t0 = performance.now(); this.bt0 = this.t0;
     this.kick();
     this.cyc = setInterval(() => { if (!this.rm.matches && !this.state.picked) { this.bt0 = performance.now(); this.setState({ act: (this.state.act + 1) % 6 }); this.kick(); } }, 4600);
@@ -512,6 +523,7 @@ class Component extends DCLogic {
     if (this.raf) cancelAnimationFrame(this.raf);
     clearInterval(this.cyc);
     if (this.rm && this.rm.removeEventListener) this.rm.removeEventListener('change', this.onRM);
+    if (this.mqN && this.mqN.removeEventListener) this.mqN.removeEventListener('change', this.onMQ);
   }
   kick() { if (!this.raf) this.raf = requestAnimationFrame((t) => this.step(t)); }
   step(now) {
@@ -530,6 +542,7 @@ class Component extends DCLogic {
   }
 
   heroMove = (e) => {
+    if (e.pointerType === 'touch') return;
     const r = e.currentTarget.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
     this.mouse = [x / r.width - 0.5, y / r.height - 0.5];
     const sx = Math.round(x / r.width * 1200), sy = Math.round(y / r.height * 540);
@@ -616,7 +629,7 @@ class Component extends DCLogic {
     const disc = DISC.map((x, i) => ({ num: '0' + (i + 1), name: x[0], desc: x[1], on: i === s.act, numColor: i === s.act ? accent : '#5F6368', nameColor: i === s.act ? accent : INK, pick: () => { this.bt0 = performance.now(); this.setState({ act: i, picked: true }); this.kick(); } }));
     const dr = ISO(SCENES[s.act], SFIT[s.act], this.bp, accent, tint);
     return Object.assign(
-      { accent, tint, pop, popSoft, tintSoft, blobHero: BLOB_HERO, blobDisc: BLOB_DISC, accentLine: accent + '59', disc, show: s.show, cx: s.cx, cy: s.cy, lx: s.lx, ly: s.ly, coord: s.coord, n: s.n, mx: s.mx, rd: s.rd, mxLabel: s.mx + '%', rdLabel: s.rd + ' m', heroMove: this.heroMove, heroLeave: this.heroLeave, reprint: this.reprint, setN: this.setN, setMx: this.setMx, setRd: this.setRd, shuffle: this.shuffle,
+      { heroVB: s.narrow ? '190 70 820 430' : '0 0 1200 540', accent, tint, pop, popSoft, tintSoft, blobHero: BLOB_HERO, blobDisc: BLOB_DISC, accentLine: accent + '59', disc, show: s.show, cx: s.cx, cy: s.cy, lx: s.lx, ly: s.ly, coord: s.coord, n: s.n, mx: s.mx, rd: s.rd, mxLabel: s.mx + '%', rdLabel: s.rd + ' m', heroMove: this.heroMove, heroLeave: this.heroLeave, reprint: this.reprint, setN: this.setN, setMx: this.setMx, setRd: this.setRd, shuffle: this.shuffle,
         dPaths: dr.paths, dTexts: dr.texts, dStatus: dr.shown < dr.n ? 'Building' : 'Complete', dLayer: 'Layer ' + String(dr.shown).padStart(2, '0') + ' / ' + String(dr.n).padStart(2, '0'), discName: DISC[s.act][0], discNo: '0' + (s.act + 1), discAria: DARIA[s.act] },
       this.hero(), this.plan(tint), this.works(accent, tint, pop)
     );
