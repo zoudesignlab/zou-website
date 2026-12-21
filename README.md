@@ -30,3 +30,7 @@ All the text is in `index.html`. Search for the words you want to change and edi
 ## Contact
 
 zoudesignservices@gmail.com · +91 99869 85200
+
+## Licence
+
+All rights reserved. The code, design, text and logo may not be copied or reused without written permission. See `LICENSE`.
