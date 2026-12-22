@@ -6,6 +6,10 @@ Homepage for ZOU, a multidisciplinary design and technology consultancy in Chenn
 
 - `index.html`: the whole site in one file (layout, animations, interactive demos). Preact and htm are bundled inside, so there is nothing to install.
 - `zou-logo.png`: the ZOU logo, also used as the browser tab icon.
+- `zou-share.png`: the preview picture shown when the link is shared.
+- `sitemap.xml`: the page list for Google Search Console.
+
+If the site moves to its own domain, replace `https://zoudesignlab.github.io/zou-website/` in `index.html` and `sitemap.xml` with the new address.
 
 ## View it locally
 
